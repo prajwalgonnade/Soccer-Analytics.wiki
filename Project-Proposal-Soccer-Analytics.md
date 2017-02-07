@@ -1,0 +1,11 @@
+##Existing System   
+During our research on Soccer Analytics system, we found that only certain factors are taken into consideration while evaluating a player’s performance. The existing one is not comprehensive enough to involve other important factors that can provide greater insights into player ability.   
+
+##Business Case 
+The success of a Soccer Club depends on the performance of its players. The best combination of players leads to trophies which in turn lead to revenue from increased ticket sales, sponsorships, merchandise sales, broadcasting revenue etc. Therefore, it becomes ever so important that a soccer club recruits the best available players to achieve on-field as well as off-field success. As important are the revenues, sometimes it also becomes imperative to improve upon the squad to address the weak areas of the squad as well as uncontrollable injuries.    
+Current systems in the soccer analytics market have limited comparison parameters. For example, Opta Sports is a major player in the sports analytics market, but where it lacks is player comparisons in terms of position-specific attributes.   
+      
+**Our USP:** To address this issue, we are proposing a soccer analytics system which takes into priority the player's’ position-specific attributes. Our solution will provide support to management of these teams on decisions on the best currently available attackers, midfielders or defenders in the market. The system will provide top players based on parameters like goals scored for a Striker, assists made for a Midfielder, successful tackles for a defender.
+To implement the solution, we will be using Hadoop MapReduce framework which takes hiring club’s management input in choosing what type of player it wants(Striker, Midfielder, Defender). The input will include the position the management staff considers to be in need of reinforcement and the output will be top players available in the transfer market.   
+   
+**Data Requirement:** The data required for this project will be acquired from a tandem of online sources (Github, Kaggle) and data generation tools. The data would be with respect to player attributes common to all types of players and our solution would pick only pick only those attributes which are relevant to that type of player.
